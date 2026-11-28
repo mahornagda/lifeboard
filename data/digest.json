@@ -52,6 +52,15 @@
  ],
  "words": [
   {
+   "date": "2026-11-28",
+   "word": "parse",
+   "url": "https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28",
+   "pronunciation": "PARSS",
+   "pos": "verb",
+   "definition": "to study (something) by looking at its parts closely",
+   "example": "The lawyer meticulously parsed the wording of the final contract to be sure that her client would get all that he was asking for."
+  },
+  {
    "date": "2026-11-27",
    "word": "injunction",
    "url": "https://www.merriam-webster.com/word-of-the-day/injunction-2026-11-27",
@@ -664,5 +673,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-11-28T02:44+05:30"
+ "updatedAt": "2026-11-28T20:57+05:30"
 }
