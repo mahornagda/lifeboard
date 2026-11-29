@@ -94,6 +94,7 @@ export function renderTopbar(app, el) {
     tog('sidebar', 'sidebar', 'Sidebar  ['),
     h('label', { class: 'quick-wrap' }, icon('plus', 16), quick, h('kbd', null, 'n')),
     h('label', { class: 'search-wrap' }, icon('search', 16), search),
+    h('nav', { id: 'pins', class: 'pins', 'aria-label': 'Pinned links' }),
     h('div', { class: 'top-actions' },
       h('button', { class: 'icon-btn', id: 'undo', title: 'Undo  ⌘Z', onclick: () => app.undo() }, icon('undo')),
       h('button', { class: 'icon-btn', id: 'redo', title: 'Redo  ⇧⌘Z', onclick: () => app.redo() }, icon('redo')),
@@ -104,6 +105,10 @@ export function renderTopbar(app, el) {
 }
 
 export function updateTopbar(app) {
+  const pins = document.getElementById('pins');
+  if (pins) pins.replaceChildren(...(app.s.pins || []).map((p) => h('span', { class: 'pin' },
+    h('a', { href: p.url, target: '_blank', rel: 'noopener', title: `Open ${p.title}` }, `${p.emoji || '🔗'} ${p.title}`),
+    h('button', { class: 'pin-x', title: `Unpin ${p.title}`, 'aria-label': `Unpin ${p.title}`, onclick: () => { if (confirm(`Unpin “${p.title}”?`)) app.do(S.deletePin, p.id); } }, '×'))));
   document.getElementById('undo').disabled = !app.past.length;
   document.getElementById('redo').disabled = !app.future.length;
   document.getElementById('hide-done').textContent = app.ui.hideDone ? 'Done: hidden' : 'Done: shown';

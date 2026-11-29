@@ -175,7 +175,22 @@ async function readLinkBoard(hash) {
   return JSON.parse(file.truncated ? await (await fetch(file.raw_url)).text() : file.content);
 }
 
+// #pin=<base64url JSON {title,url,emoji}> — pins one link to the top bar; nothing else changes.
+function consumePin() {
+  const m = location.hash.match(/pin=([^&]+)/);
+  if (!m) return false;
+  history.replaceState(null, '', location.pathname + location.search);
+  try {
+    const p = JSON.parse(decodeURIComponent(escape(atob(m[1].replace(/-/g, '+').replace(/_/g, '/')))));
+    const before = (app.s.pins || []).length;
+    app.do(S.addPin, p);
+    app.toast((app.s.pins || []).length > before ? `Pinned “${p.title}” to your top bar ✨` : `“${p.title}” is already pinned`);
+  } catch { app.toast('That pin link could not be read'); }
+  return true;
+}
+
 async function consumeLink() {
+  if (consumePin()) return;
   if (!/(seed|gist)=/.test(location.hash)) return;
   const { hash } = location;
   history.replaceState(null, '', location.pathname + location.search);

@@ -39,7 +39,7 @@ export function addDays(key, n) {
 }
 
 export function emptyState() {
-  return { version: 2, updatedAt: 0, themes: [], tasks: [], checks: {}, logs: [], scratch: '', wishlist: [], wordSince: '' };
+  return { version: 2, updatedAt: 0, themes: [], tasks: [], checks: {}, logs: [], scratch: '', wishlist: [], pins: [], wordSince: '' };
 }
 
 const touch = (s) => ({ ...s, updatedAt: Date.now() });
@@ -193,6 +193,18 @@ export const updateWish = (s, id, patch) => touch({ ...s, wishlist: s.wishlist.m
 export const toggleWish = (s, id) => touch({ ...s, wishlist: s.wishlist.map((w) => (w.id === id ? { ...w, done: !w.done } : w)) });
 export const deleteWish = (s, id) => touch({ ...s, wishlist: s.wishlist.filter((w) => w.id !== id) });
 
+// ---------- pinned links (chips in the top bar) ----------
+// Only https links. Adding the same URL twice just renames it.
+export function addPin(s, { title, url, emoji = '🔗', id = uid() }) {
+  const t = String(title || '').trim(); const u = String(url || '').trim();
+  if (!t || !/^https:\/\//.test(u)) return s;
+  const pins = s.pins || [];
+  const same = pins.find((p) => p.url === u);
+  if (same) return touch({ ...s, pins: pins.map((p) => (p.url === u ? { ...p, title: t, emoji } : p)) });
+  return touch({ ...s, pins: [...pins, { id, title: t, url: u, emoji }] });
+}
+export const deletePin = (s, id) => touch({ ...s, pins: (s.pins || []).filter((p) => p.id !== id) });
+
 // ---------- quick-add parser ----------
 // "fin: pay rent ! * @fri"  → theme starting "fin", urgent, important, due next Friday.
 const DOW = ['sun', 'mon', 'tue', 'wed', 'thu', 'fri', 'sat'];
@@ -238,6 +250,7 @@ export function validate(raw) {
     ...s,
     version: 2,
     wishlist: Array.isArray(s.wishlist) ? s.wishlist.filter((w) => w && w.id && w.title) : [],
+    pins: Array.isArray(s.pins) ? s.pins.filter((p) => p && p.id && p.title && /^https:\/\//.test(p.url || '')) : [],
     // v1 boards kept the type on the theme; move it onto each item, then drop it from the theme.
     themes: themes.map(({ kind, ...t }) => ({ collapsed: false, hidden: false, ...t, color: PALETTE[t.color] ? t.color : 'slate' })),
     tasks: s.tasks.filter((t) => t && t.id && byId.has(t.themeId) && t.title)

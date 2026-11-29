@@ -161,3 +161,17 @@ test('wishlist: add, tick, rename, delete', () => {
   assert.equal(s.wishlist[0].title, 'Link to Gmail');
   assert.equal(S.deleteWish(s, 'w1').wishlist.length, 0);
 });
+
+test('pins: https only, no duplicates, survive validate, delete', () => {
+  let s = S.emptyState();
+  s = S.addPin(s, { title: 'When in Zuela', url: 'https://example.com/#k=1', emoji: '💞' });
+  assert.equal(s.pins.length, 1);
+  assert.equal(S.addPin(s, { title: 'bad', url: 'javascript:alert(1)' }), s);
+  s = S.addPin(s, { title: 'Renamed', url: 'https://example.com/#k=1' });
+  assert.equal(s.pins.length, 1);
+  assert.equal(s.pins[0].title, 'Renamed');
+  const v = S.validate({ ...s, pins: [...s.pins, { id: 'x', title: 'evil', url: 'http://x' }] });
+  assert.equal(v.pins.length, 1);
+  assert.equal(S.validate({ themes: [], tasks: [], logs: [], checks: {} }).pins.length, 0);
+  assert.equal(S.deletePin(s, s.pins[0].id).pins.length, 0);
+});

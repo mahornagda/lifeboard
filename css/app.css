@@ -417,3 +417,12 @@ i.wcell { width: 12px; height: 12px; }
   .wgrid { grid-template-columns: repeat(14, 20px); } .wcell { width: 20px; height: 20px; }
   .word-table td:nth-child(3) { display: none; }
 }
+
+/* pinned links in the top bar */
+.pins { display: flex; gap: 6px; align-items: center; flex: 0 0 auto; }
+.pins:empty { display: none; }
+.pin { display: inline-flex; align-items: center; border: var(--line); border-radius: 999px; background: #ffd3e3; box-shadow: var(--shadow-sm); overflow: hidden; transition: transform .08s; }
+.pin:hover { transform: translate(-1px, -1px); box-shadow: 3px 3px 0 var(--ink); }
+.pin a { padding: 4px 4px 4px 11px; font-weight: 700; font-size: 13px; color: var(--ink); text-decoration: none; white-space: nowrap; }
+.pin-x { border: 0; background: transparent; font-weight: 800; padding: 2px 9px 2px 5px; cursor: pointer; color: var(--muted); }
+.pin-x:hover { color: var(--ink); }
