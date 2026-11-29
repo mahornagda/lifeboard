@@ -52,6 +52,15 @@
  ],
  "words": [
   {
+   "date": "2026-11-29",
+   "word": "extraneous",
+   "url": "https://www.merriam-webster.com/word-of-the-day/extraneous-2026-11-29",
+   "pronunciation": "ek-STRAY-nee-us",
+   "pos": "adjective",
+   "definition": "not forming an essential part",
+   "example": "The woman who reported the robbery kept bringing up extraneous facts, such as what she’d had for lunch."
+  },
+  {
    "date": "2026-11-28",
    "word": "parse",
    "url": "https://www.merriam-webster.com/word-of-the-day/parse-2026-11-28",
@@ -673,5 +682,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-11-28T20:57+05:30"
+ "updatedAt": "2026-11-29T12:50+05:30"
 }
