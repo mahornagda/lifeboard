@@ -52,6 +52,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-01",
+   "word": "cerebral",
+   "url": "https://www.merriam-webster.com/word-of-the-day/cerebral-2026-12-01",
+   "pronunciation": "suh-REE-brul",
+   "pos": "adjective",
+   "definition": "related to the mind rather than to feelings",
+   "example": "The movie is a cerebral thriller with intricate plot turns that reward the viewer's careful attention."
+  },
+  {
    "date": "2026-11-30",
    "word": "googol",
    "url": "https://www.merriam-webster.com/word-of-the-day/googol-2026-11-30",
@@ -691,5 +700,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-01T03:59+05:30"
+ "updatedAt": "2026-12-01T21:29+05:30"
 }
