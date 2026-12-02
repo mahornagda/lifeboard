@@ -1,6 +1,20 @@
 {
  "rbi": [
   {
+   "id": 64107,
+   "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
+   "date": "2026-12-02",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64107",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR16291B629430A4EE4ACBBD533B8F69ECCE51.PDF"
+  },
+  {
+   "id": 64105,
+   "title": "RBI invites public comments on the draft Amendment Directions for review of deposit acceptance norms for NBFCs and HFCs",
+   "date": "2026-12-02",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64105",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1627F02E1D0F02E34FF596CE5432A2341C97.PDF"
+  },
+  {
    "id": 64076,
    "title": "RBI issues Reserve Bank of India (Call, Notice and Term Money Markets) Directions, 2026",
    "date": "2026-11-30",
@@ -51,6 +65,15 @@
   }
  ],
  "words": [
+  {
+   "date": "2026-12-02",
+   "word": "irrupt",
+   "url": "https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02",
+   "pronunciation": "ih-RUPT",
+   "pos": "verb",
+   "definition": "to rush in forcibly",
+   "example": "The air resounds with a loud boom whenever the sea irrupts into the cavern at high tide."
+  },
   {
    "date": "2026-12-01",
    "word": "cerebral",
@@ -700,5 +723,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-01T21:29+05:30"
+ "updatedAt": "2026-12-02T20:35+05:30"
 }
