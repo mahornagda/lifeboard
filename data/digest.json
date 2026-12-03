@@ -66,6 +66,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-03",
+   "word": "maelstrom",
+   "url": "https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03",
+   "pronunciation": "MAIL-strum",
+   "pos": "noun",
+   "definition": "a powerful often violent whirlpool",
+   "example": "He was caught in a maelstrom of emotions after the news he received over the phone."
+  },
+  {
    "date": "2026-12-02",
    "word": "irrupt",
    "url": "https://www.merriam-webster.com/word-of-the-day/irrupt-2026-12-02",
@@ -723,5 +732,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-02T20:35+05:30"
+ "updatedAt": "2026-12-03T22:45+05:30"
 }
