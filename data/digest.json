@@ -66,6 +66,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-04",
+   "word": "erstwhile",
+   "url": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04",
+   "pronunciation": "ERST-wile",
+   "pos": "adjective",
+   "definition": "former, previous",
+   "example": "While sad to have left his erstwhile colleagues and a job he enjoyed, Ross felt energized by the fresh opportunities afforded by a new career."
+  },
+  {
    "date": "2026-12-03",
    "word": "maelstrom",
    "url": "https://www.merriam-webster.com/word-of-the-day/maelstrom-2026-12-03",
@@ -732,5 +741,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-03T22:45+05:30"
+ "updatedAt": "2026-12-04T15:08+05:30"
 }
