@@ -66,6 +66,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-05",
+   "word": "permeable",
+   "url": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05",
+   "pronunciation": "PER-mee-uh-bul",
+   "pos": "adjective",
+   "definition": "allowing liquids or gases to pass through",
+   "example": "The new permeable pavement helped reduce flooding in our neighborhood."
+  },
+  {
    "date": "2026-12-04",
    "word": "erstwhile",
    "url": "https://www.merriam-webster.com/word-of-the-day/erstwhile-2026-12-04",
@@ -741,5 +750,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-04T15:08+05:30"
+ "updatedAt": "2026-12-05T17:22+05:30"
 }
