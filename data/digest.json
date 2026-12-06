@@ -66,6 +66,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-06",
+   "word": "aficionado",
+   "url": "https://www.merriam-webster.com/word-of-the-day/aficionado-2026-12-06",
+   "pronunciation": "uh-fish-ee-uh-NAH-doh",
+   "pos": "noun",
+   "definition": "a knowledgeable and devoted fan",
+   "example": "Mickey’s brother, a jazz aficionado , was a regular at the downtown clubs and often bought new records on the day they were released."
+  },
+  {
    "date": "2026-12-05",
    "word": "permeable",
    "url": "https://www.merriam-webster.com/word-of-the-day/permeable-2026-12-05",
@@ -750,5 +759,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-05T17:22+05:30"
+ "updatedAt": "2026-12-06T17:18+05:30"
 }
