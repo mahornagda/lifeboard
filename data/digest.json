@@ -1,6 +1,13 @@
 {
  "rbi": [
   {
+   "id": 64150,
+   "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
+   "date": "2026-12-08",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64150",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1672C7DA824318404FC2AF93D5491E7125C0.PDF"
+  },
+  {
    "id": 64107,
    "title": "RBI invites public comments on the Draft “Reserve Bank of India (Treatment of Wilful Defaulters and Large Defaulters) Directions, 2026”",
    "date": "2026-12-02",
@@ -51,6 +58,15 @@
   }
  ],
  "words": [
+  {
+   "date": "2026-12-08",
+   "word": "vis-à-vis",
+   "url": "https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08",
+   "pronunciation": "VEEZ-uh-VEE",
+   "pos": "preposition",
+   "definition": "in relation to",
+   "example": "The candidate was asked where they stood vis-à-vis plans to develop the old warehouse district into a commercial center."
+  },
   {
    "date": "2026-12-07",
    "word": "debonair",
@@ -754,5 +770,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-07T18:45+05:30"
+ "updatedAt": "2026-12-08T23:46+05:30"
 }
