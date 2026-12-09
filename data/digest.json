@@ -59,6 +59,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-09",
+   "word": "orotund",
+   "url": "https://www.merriam-webster.com/word-of-the-day/orotund-2026-12-09",
+   "pronunciation": "OR-uh-tund",
+   "pos": "adjective",
+   "definition": "full, strong, and clear in sound",
+   "example": "As a child, she loved listening to her grandfather’s rich, orotund baritone as he told stories of his childhood growing up overseas."
+  },
+  {
    "date": "2026-12-08",
    "word": "vis-à-vis",
    "url": "https://www.merriam-webster.com/word-of-the-day/vis-vis-2026-12-08",
@@ -770,5 +779,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-08T23:46+05:30"
+ "updatedAt": "2026-12-09T11:10+05:30"
 }
