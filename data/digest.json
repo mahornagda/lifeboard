@@ -59,6 +59,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-10",
+   "word": "beguile",
+   "url": "https://www.merriam-webster.com/word-of-the-day/beguile-2026-12-10",
+   "pronunciation": "bih-GHYLE",
+   "pos": "verb",
+   "definition": "to attract or interest someone",
+   "example": "He beguiled the audience with his smooth and seductive voice."
+  },
+  {
    "date": "2026-12-09",
    "word": "orotund",
    "url": "https://www.merriam-webster.com/word-of-the-day/orotund-2026-12-09",
@@ -779,5 +788,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-09T11:10+05:30"
+ "updatedAt": "2026-12-10T15:01+05:30"
 }
