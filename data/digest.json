@@ -1,6 +1,13 @@
 {
  "rbi": [
   {
+   "id": 64187,
+   "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
+   "date": "2026-12-11",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64187",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17098241791DF9394D21920FE2C385B7431D.PDF"
+  },
+  {
    "id": 64173,
    "title": "Final Directions on Concentration Norms of RCBs",
    "date": "2026-12-10",
@@ -811,5 +818,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-11T11:19+05:30"
+ "updatedAt": "2026-12-12T04:53+05:30"
 }
