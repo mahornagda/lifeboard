@@ -1,6 +1,20 @@
 {
  "rbi": [
   {
+   "id": 64173,
+   "title": "Final Directions on Concentration Norms of RCBs",
+   "date": "2026-12-10",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64173",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1695F9CDC7B5414F49399B3C62FEBA014021.PDF"
+  },
+  {
+   "id": 64171,
+   "title": "Reserve Bank invites public comments on the draft “Reserve Bank of India (Non-Banking Financial Companies – Acquisition of Shareholding or Control) Amendment Directions, 2026”",
+   "date": "2026-12-10",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64171",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1693E58AC2B06D5E4CAEB7148F7D0F480731.PDF"
+  },
+  {
    "id": 64150,
    "title": "RBI issues Draft Amendment Directions for ‘Disclosure of Interest Rates on Loans by Regulated Entities’",
    "date": "2026-12-08",
@@ -58,6 +72,15 @@
   }
  ],
  "words": [
+  {
+   "date": "2026-12-11",
+   "word": "sophistry",
+   "url": "https://www.merriam-webster.com/word-of-the-day/sophistry-2026-12-11",
+   "pronunciation": "SAH-fuh-stree",
+   "pos": "noun",
+   "definition": "subtly deceptive reasoning or argumentation",
+   "example": "The professor challenged the student’s arguments, insisting they were based on sophistry and could be easily disproven."
+  },
   {
    "date": "2026-12-10",
    "word": "beguile",
@@ -788,5 +811,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-10T15:01+05:30"
+ "updatedAt": "2026-12-11T11:19+05:30"
 }
