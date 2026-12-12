@@ -80,6 +80,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-12",
+   "word": "labile",
+   "url": "https://www.merriam-webster.com/word-of-the-day/labile-2026-12-12",
+   "pronunciation": "LAY-byle",
+   "pos": "adjective",
+   "definition": "readily open to change",
+   "example": "He's known for being somewhat labile , his moods seeming to change with the wind."
+  },
+  {
    "date": "2026-12-11",
    "word": "sophistry",
    "url": "https://www.merriam-webster.com/word-of-the-day/sophistry-2026-12-11",
@@ -818,5 +827,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-12T04:53+05:30"
+ "updatedAt": "2026-12-12T20:14+05:30"
 }
