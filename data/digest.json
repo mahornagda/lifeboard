@@ -80,6 +80,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-13",
+   "word": "juncture",
+   "url": "https://www.merriam-webster.com/word-of-the-day/juncture-2026-12-13",
+   "pronunciation": "JUNK-cher",
+   "pos": "noun",
+   "definition": "an important point in a process or activity",
+   "example": "“At this juncture in the editing process,” said Philip, “it is important that all facts have been double-checked and sources verified.”"
+  },
+  {
    "date": "2026-12-12",
    "word": "labile",
    "url": "https://www.merriam-webster.com/word-of-the-day/labile-2026-12-12",
@@ -827,5 +836,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-12T20:14+05:30"
+ "updatedAt": "2026-12-13T11:26+05:30"
 }
