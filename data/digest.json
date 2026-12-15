@@ -80,6 +80,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-15",
+   "word": "quixotic",
+   "url": "https://www.merriam-webster.com/word-of-the-day/quixotic-2026-12-15",
+   "pronunciation": "kwik-SAH-tik",
+   "pos": "adjective",
+   "definition": "foolishly impractical especially in the pursuit of ideals",
+   "example": "Although they lived on opposite ends of the world, they shared quixotic dreams about the future."
+  },
+  {
    "date": "2026-12-14",
    "word": "nary a",
    "url": "https://www.merriam-webster.com/word-of-the-day/nary-a-2026-12-14",
@@ -845,5 +854,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-14T19:27+05:30"
+ "updatedAt": "2026-12-15T17:28+05:30"
 }
