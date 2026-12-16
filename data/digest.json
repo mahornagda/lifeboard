@@ -1,6 +1,13 @@
 {
  "rbi": [
   {
+   "id": 64201,
+   "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
+   "date": "2026-12-15",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64201",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1723A32B469E37284BC38893A1F01EC2FFFE.PDF"
+  },
+  {
    "id": 64187,
    "title": "RBI issues Draft Amendment Directions on ‘Internal Grievance Redress Mechanism’",
    "date": "2026-12-11",
@@ -79,6 +86,15 @@
   }
  ],
  "words": [
+  {
+   "date": "2026-12-16",
+   "word": "frisson",
+   "url": "https://www.merriam-webster.com/word-of-the-day/frisson-2026-12-16",
+   "pronunciation": "free-SOHN (the second vowel is pronounced nasally)",
+   "pos": "noun",
+   "definition": "a sudden strong feeling or emotion",
+   "example": "We felt a frisson of holiday cheer walking through the city park, which was festooned with whimsical decorations."
+  },
   {
    "date": "2026-12-15",
    "word": "quixotic",
@@ -854,5 +870,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-15T17:28+05:30"
+ "updatedAt": "2026-12-16T11:24+05:30"
 }
