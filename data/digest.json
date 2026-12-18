@@ -87,6 +87,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-18",
+   "word": "weasel word",
+   "url": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18",
+   "pronunciation": "WEE-zul-WERD",
+   "pos": "noun",
+   "definition": "a word used to avoid being clear or direct",
+   "example": "\"Reorganization\" is just a weasel word that the company is using to say that jobs are being eliminated."
+  },
+  {
    "date": "2026-12-17",
    "word": "telegenic",
    "url": "https://www.merriam-webster.com/word-of-the-day/telegenic-2026-12-17",
@@ -879,5 +888,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-17T11:17+05:30"
+ "updatedAt": "2026-12-18T15:00+05:30"
 }
