@@ -87,6 +87,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-19",
+   "word": "contiguous",
+   "url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
+   "pronunciation": "kun-TIG-yuh-wus",
+   "pos": "adjective",
+   "definition": "touching along a boundary",
+   "example": "Studying abroad in France made it much cheaper for us to travel to contiguous countries."
+  },
+  {
    "date": "2026-12-18",
    "word": "weasel word",
    "url": "https://www.merriam-webster.com/word-of-the-day/weasel-word-2026-12-18",
@@ -888,5 +897,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-18T15:00+05:30"
+ "updatedAt": "2026-12-19T10:34+05:30"
 }
