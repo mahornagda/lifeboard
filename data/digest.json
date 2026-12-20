@@ -87,6 +87,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-20",
+   "word": "repartee",
+   "url": "https://www.merriam-webster.com/word-of-the-day/repartee-2026-12-20",
+   "pronunciation": "rep-er-TEE",
+   "pos": "noun",
+   "definition": "an exchange of clever statements and replies",
+   "example": "The twins’ repartee at the back of the class always cracked up their classmates, though their teacher was rarely amused."
+  },
+  {
    "date": "2026-12-19",
    "word": "contiguous",
    "url": "https://www.merriam-webster.com/word-of-the-day/contiguous-2026-12-19",
@@ -897,5 +906,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-19T10:34+05:30"
+ "updatedAt": "2026-12-20T17:37+05:30"
 }
