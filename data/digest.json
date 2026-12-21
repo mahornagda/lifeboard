@@ -1,6 +1,13 @@
 {
  "rbi": [
   {
+   "id": 64230,
+   "title": "RBI issues Reserve Bank of India (Secondary Market Transactions in Government Securities) Directions, 2026",
+   "date": "2026-12-21",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64230",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR17520C47576415F947DC9705EEB68CEC5271.PDF"
+  },
+  {
    "id": 64201,
    "title": "RBI Issues Amendment Directions on ‘Branch Authorisation’",
    "date": "2026-12-15",
@@ -915,5 +922,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-21T11:01+05:30"
+ "updatedAt": "2026-12-21T20:37+05:30"
 }
