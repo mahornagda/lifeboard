@@ -94,6 +94,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-23",
+   "word": "possum",
+   "url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
+   "pronunciation": "PAH-sum",
+   "pos": "noun",
+   "definition": "a common omnivorous marsupial of North and Central America",
+   "example": "When threatened, some possums famously feign death by curling up and remaining motionless and unresponsive, hence the expression “ play possum ” meaning “to pretend to be asleep or dead.”"
+  },
+  {
    "date": "2026-12-22",
    "word": "harbinger",
    "url": "https://www.merriam-webster.com/word-of-the-day/harbinger-2026-12-22",
@@ -931,5 +940,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-23T04:31+05:30"
+ "updatedAt": "2026-12-23T11:26+05:30"
 }
