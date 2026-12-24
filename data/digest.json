@@ -94,6 +94,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-24",
+   "word": "advent",
+   "url": "https://www.merriam-webster.com/word-of-the-day/advent-2026-12-24",
+   "pronunciation": "AD-vent",
+   "pos": "noun",
+   "definition": "the time when something begins or arrives",
+   "example": "The presentation focused on the advent of the smartphone, exploring how the new technology revolutionized the way we access information and stay connected."
+  },
+  {
    "date": "2026-12-23",
    "word": "possum",
    "url": "https://www.merriam-webster.com/word-of-the-day/possum-2026-12-23",
@@ -940,5 +949,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-23T11:26+05:30"
+ "updatedAt": "2026-12-24T15:45+05:30"
 }
