@@ -94,6 +94,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-26",
+   "word": "corollary",
+   "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
+   "pronunciation": "KOR-uh-lair-ee",
+   "pos": "noun",
+   "definition": "something that naturally follows or results from another thing",
+   "example": "Two corollaries of investment in parks and other green spaces are cleaner air and lower temperatures in neighboring communities."
+  },
+  {
    "date": "2026-12-25",
    "word": "genial",
    "url": "https://www.merriam-webster.com/word-of-the-day/genial-2026-12-25",
@@ -958,5 +967,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-25T15:54+05:30"
+ "updatedAt": "2026-12-26T15:21+05:30"
 }
