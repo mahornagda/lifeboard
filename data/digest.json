@@ -94,6 +94,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-27",
+   "word": "enhance",
+   "url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
+   "pronunciation": "in-HANSS",
+   "pos": "verb",
+   "definition": "to increase or improve something",
+   "example": "You can enhance the flavor of the dish by using fresh herbs."
+  },
+  {
    "date": "2026-12-26",
    "word": "corollary",
    "url": "https://www.merriam-webster.com/word-of-the-day/corollary-2026-12-26",
@@ -967,5 +976,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-26T15:21+05:30"
+ "updatedAt": "2026-12-27T11:09+05:30"
 }
