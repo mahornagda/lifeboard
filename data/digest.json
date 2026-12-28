@@ -94,6 +94,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-28",
+   "word": "umbra",
+   "url": "https://www.merriam-webster.com/word-of-the-day/umbra-2026-12-28",
+   "pronunciation": "UM-bruh",
+   "pos": "noun",
+   "definition": "a conical shadow from a celestial body",
+   "example": "During a solar eclipse observers located within the umbra experience a complete blocking of the sun by the moon."
+  },
+  {
    "date": "2026-12-27",
    "word": "enhance",
    "url": "https://www.merriam-webster.com/word-of-the-day/enhance-2026-12-27",
@@ -976,5 +985,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-27T11:09+05:30"
+ "updatedAt": "2026-12-28T16:50+05:30"
 }
