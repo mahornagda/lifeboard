@@ -1,6 +1,27 @@
 {
  "rbi": [
   {
+   "id": 64278,
+   "title": "RBI invites public comments on the Reserve Bank of India (Non-Banking Financial Companies – Branch Authorisation) Second Amendment Directions",
+   "date": "2026-12-29",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64278",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1800C220D2E9A87247929A4B4C7C91FD362D.PDF"
+  },
+  {
+   "id": 64276,
+   "title": "RBI issues Amendment Directions for entity-wise Digital Banking Channels Authorisation, Directions, 2025",
+   "date": "2026-12-29",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64276",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1798C662440DB73C4C799951D6D0058C6B40.PDF"
+  },
+  {
+   "id": 64274,
+   "title": "RBI issues Amendment Directions for Reserve Bank of India (Undertaking of Financial Services) Directions, 2026",
+   "date": "2026-12-29",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64274",
+   "pdf": "https://rbidocs.rbi.org.in/rdocs/PressRelease/PDFs/PR1796E9C1F4069B394BAB9A1E9108B9B79D99.PDF"
+  },
+  {
    "id": 64236,
    "title": "RBI Issues Amendment Directions harmonising and consolidating Control Functions",
    "date": "2026-12-22",
@@ -994,5 +1015,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-29T12:29+05:30"
+ "updatedAt": "2026-12-29T22:43+05:30"
 }
