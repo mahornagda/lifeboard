@@ -115,6 +115,15 @@
  ],
  "words": [
   {
+   "date": "2026-12-31",
+   "word": "auspicious",
+   "url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
+   "pronunciation": "aw-SPISH-us",
+   "pos": "adjective",
+   "definition": "showing or suggesting that future success is likely",
+   "example": "The young musician’s auspicious debut album reveals her songwriting as already more accomplished than that of artists twice her age and stature."
+  },
+  {
    "date": "2026-12-30",
    "word": "babel",
    "url": "https://www.merriam-webster.com/word-of-the-day/babel-2026-12-30",
@@ -1024,5 +1033,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-30T11:44+05:30"
+ "updatedAt": "2026-12-31T11:42+05:30"
 }
