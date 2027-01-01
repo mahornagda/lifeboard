@@ -115,6 +115,15 @@
  ],
  "words": [
   {
+   "date": "2027-01-01",
+   "word": "redux",
+   "url": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01",
+   "pronunciation": "ree-DUKS",
+   "pos": "adjective",
+   "definition": "brought back",
+   "example": "Following a spell of unseasonably warm weather in late December, early January felt like winter redux as the region experienced a series of frigid, snowy days."
+  },
+  {
    "date": "2026-12-31",
    "word": "auspicious",
    "url": "https://www.merriam-webster.com/word-of-the-day/auspicious-2026-12-31",
@@ -1033,5 +1042,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2026-12-31T11:42+05:30"
+ "updatedAt": "2027-01-01T12:17+05:30"
 }
