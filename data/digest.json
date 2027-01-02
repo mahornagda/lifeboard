@@ -115,6 +115,15 @@
  ],
  "words": [
   {
+   "date": "2027-01-02",
+   "word": "polymath",
+   "url": "https://www.merriam-webster.com/word-of-the-day/polymath-2027-01-02",
+   "pronunciation": "PAH-lee-math",
+   "pos": "noun",
+   "definition": "someone who knows a lot about many different things",
+   "example": "Having a polymath on our trivia team helps us keep our winning streak."
+  },
+  {
    "date": "2027-01-01",
    "word": "redux",
    "url": "https://www.merriam-webster.com/word-of-the-day/redux-2027-01-01",
@@ -1042,5 +1051,5 @@
    "example": "The elegiac tone of the singer’s first album always leaves me in tears."
   }
  ],
- "updatedAt": "2027-01-01T12:17+05:30"
+ "updatedAt": "2027-01-02T11:32+05:30"
 }
